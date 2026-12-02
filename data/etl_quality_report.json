@@ -1,0 +1,14 @@
+{
+  "raw_rows": 295732,
+  "clean_rows": 295557,
+  "matches_count": 1243,
+  "seasons_span": "2008\u20132026",
+  "super_over_rows_excluded": 175,
+  "duplicate_rows_removed": 0,
+  "non_bowler_runs_excluded_from_econ": 7142,
+  "anomalous_innings_gt_120_balls": 1,
+  "anomalous_innings_gt_10_wickets": 0,
+  "null_strikers": 0,
+  "null_bowlers": 0,
+  "status": "PASS"
+}

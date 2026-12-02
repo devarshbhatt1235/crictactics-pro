@@ -1,0 +1,74 @@
+player_full,cricsheet_name,team,role,batting_hand,bowling_group,bowling_style,is_overseas,status,availability_status,workload_flag,source,verification_date
+Suryakumar Yadav,SA Yadav,India,Batter,RHB,None,None,False,Core T20I,Available,Normal,Curated T20I Core Pool (Verify Official ICC Squads),2026-11-20
+Abhishek Sharma,Abhishek Sharma,India,All-Rounder,LHB,Spin,Left-arm orthodox,False,Core T20I,Available,Normal,Curated T20I Core Pool (Verify Official ICC Squads),2026-11-20
+Sanju Samson,SV Samson,India,WK-Batter,RHB,None,None,False,Core T20I,Available,Normal,Curated T20I Core Pool (Verify Official ICC Squads),2026-11-20
+Tilak Varma,Tilak Varma,India,Batter,LHB,Spin,Right-arm offbreak,False,Core T20I,Available,Normal,Curated T20I Core Pool (Verify Official ICC Squads),2026-11-20
+Yashasvi Jaiswal,YBK Jaiswal,India,Batter,LHB,None,None,False,Core T20I,Available,Normal,Curated T20I Core Pool (Verify Official ICC Squads),2026-11-20
+Shubman Gill,Shubman Gill,India,Batter,RHB,None,None,False,Core T20I,Available,Normal,Curated T20I Core Pool (Verify Official ICC Squads),2026-11-20
+Rinku Singh,RK Singh,India,Batter,LHB,None,None,False,Core T20I,Available,Normal,Curated T20I Core Pool (Verify Official ICC Squads),2026-11-20
+Rishabh Pant,RR Pant,India,WK-Batter,LHB,None,None,False,Core T20I,Available,Normal,Curated T20I Core Pool (Verify Official ICC Squads),2026-11-20
+Hardik Pandya,HH Pandya,India,All-Rounder,RHB,Pace,Right-arm fast-medium,False,Core T20I,Available,Normal,Curated T20I Core Pool (Verify Official ICC Squads),2026-11-20
+Axar Patel,AR Patel,India,All-Rounder,LHB,Spin,Left-arm orthodox,False,Core T20I,Available,Normal,Curated T20I Core Pool (Verify Official ICC Squads),2026-11-20
+Shivam Dube,S Dube,India,All-Rounder,LHB,Pace,Right-arm medium,False,Core T20I,Available,Normal,Curated T20I Core Pool (Verify Official ICC Squads),2026-11-20
+Washington Sundar,Washington Sundar,India,All-Rounder,LHB,Spin,Right-arm offbreak,False,Core T20I,Available,Normal,Curated T20I Core Pool (Verify Official ICC Squads),2026-11-20
+Jasprit Bumrah,JJ Bumrah,India,Bowler,RHB,Pace,Right-arm fast,False,Core T20I,Available,Monitor Workload (Back-to-Back Games),Curated T20I Core Pool (Verify Official ICC Squads),2026-11-20
+Arshdeep Singh,Arshdeep Singh,India,Bowler,LHB,Pace,Left-arm fast-medium,False,Core T20I,Available,Normal,Curated T20I Core Pool (Verify Official ICC Squads),2026-11-20
+Varun Chakaravarthy,CV Varun,India,Bowler,RHB,Spin,Right-arm mystery-spin,False,Core T20I,Available,Normal,Curated T20I Core Pool (Verify Official ICC Squads),2026-11-20
+Kuldeep Yadav,Kuldeep Yadav,India,Bowler,LHB,Spin,Left-arm wrist-spin,False,Core T20I,Available,Normal,Curated T20I Core Pool (Verify Official ICC Squads),2026-11-20
+Ravi Bishnoi,Ravi Bishnoi,India,Bowler,RHB,Spin,Right-arm legbreak,False,Core T20I,Available,Normal,Curated T20I Core Pool (Verify Official ICC Squads),2026-11-20
+Harshit Rana,Harshit Rana,India,Bowler,RHB,Pace,Right-arm fast,False,Core T20I,Available,Normal,Curated T20I Core Pool (Verify Official ICC Squads),2026-11-20
+Travis Head,TM Head,Australia,Batter,LHB,Spin,Right-arm offbreak,False,Core T20I,Available,Normal,Curated T20I Core Pool (Verify Official ICC Squads),2026-11-20
+Mitchell Marsh,MR Marsh,Australia,All-Rounder,RHB,Pace,Right-arm fast-medium,False,Core T20I,Available,Normal,Curated T20I Core Pool (Verify Official ICC Squads),2026-11-20
+Josh Inglis,JP Inglis,Australia,WK-Batter,RHB,None,None,False,Core T20I,Available,Normal,Curated T20I Core Pool (Verify Official ICC Squads),2026-11-20
+Glenn Maxwell,GJ Maxwell,Australia,All-Rounder,RHB,Spin,Right-arm offbreak,False,Core T20I,Available,Normal,Curated T20I Core Pool (Verify Official ICC Squads),2026-11-20
+Marcus Stoinis,MP Stoinis,Australia,All-Rounder,RHB,Pace,Right-arm medium,False,Core T20I,Available,Normal,Curated T20I Core Pool (Verify Official ICC Squads),2026-11-20
+Tim David,TH David,Australia,All-Rounder,RHB,Spin,Right-arm offbreak,False,Core T20I,Available,Normal,Curated T20I Core Pool (Verify Official ICC Squads),2026-11-20
+Cameron Green,C Green,Australia,All-Rounder,RHB,Pace,Right-arm fast-medium,False,Core T20I,Available,Normal,Curated T20I Core Pool (Verify Official ICC Squads),2026-11-20
+Matthew Short,MW Short,Australia,All-Rounder,RHB,Spin,Right-arm offbreak,False,Core T20I,Available,Normal,Curated T20I Core Pool (Verify Official ICC Squads),2026-11-20
+Pat Cummins,PJ Cummins,Australia,Bowler,RHB,Pace,Right-arm fast,False,Core T20I,Available,Monitor Workload (Back-to-Back Games),Curated T20I Core Pool (Verify Official ICC Squads),2026-11-20
+Josh Hazlewood,JR Hazlewood,Australia,Bowler,LHB,Pace,Right-arm fast-medium,False,Core T20I,Available,Monitor Workload (Back-to-Back Games),Curated T20I Core Pool (Verify Official ICC Squads),2026-11-20
+Mitchell Starc,MA Starc,Australia,Bowler,LHB,Pace,Left-arm fast,False,Core T20I,Available,Normal,Curated T20I Core Pool (Verify Official ICC Squads),2026-11-20
+Adam Zampa,A Zampa,Australia,Bowler,RHB,Spin,Right-arm legbreak,False,Core T20I,Available,Normal,Curated T20I Core Pool (Verify Official ICC Squads),2026-11-20
+Nathan Ellis,NT Ellis,Australia,Bowler,RHB,Pace,Right-arm fast-medium,False,Core T20I,Available,Normal,Curated T20I Core Pool (Verify Official ICC Squads),2026-11-20
+Spencer Johnson,SH Johnson,Australia,Bowler,LHB,Pace,Left-arm fast,False,Core T20I,Available,Normal,Curated T20I Core Pool (Verify Official ICC Squads),2026-11-20
+Phil Salt,PD Salt,England,WK-Batter,RHB,None,None,False,Core T20I,Available,Normal,Curated T20I Core Pool (Verify Official ICC Squads),2026-11-20
+Jos Buttler,JC Buttler,England,WK-Batter,RHB,None,None,False,Core T20I,Available,Normal,Curated T20I Core Pool (Verify Official ICC Squads),2026-11-20
+Will Jacks,WG Jacks,England,All-Rounder,RHB,Spin,Right-arm offbreak,False,Core T20I,Available,Normal,Curated T20I Core Pool (Verify Official ICC Squads),2026-11-20
+Harry Brook,HC Brook,England,Batter,RHB,None,None,False,Core T20I,Available,Normal,Curated T20I Core Pool (Verify Official ICC Squads),2026-11-20
+Liam Livingstone,LS Livingstone,England,All-Rounder,RHB,Spin,Right-arm legbreak/offbreak,False,Core T20I,Available,Normal,Curated T20I Core Pool (Verify Official ICC Squads),2026-11-20
+Jacob Bethell,JG Bethell,England,All-Rounder,LHB,Spin,Left-arm orthodox,False,Core T20I,Available,Normal,Curated T20I Core Pool (Verify Official ICC Squads),2026-11-20
+Ben Duckett,BM Duckett,England,WK-Batter,LHB,None,None,False,Core T20I,Available,Normal,Curated T20I Core Pool (Verify Official ICC Squads),2026-11-20
+Sam Curran,SM Curran,England,All-Rounder,LHB,Pace,Left-arm fast-medium,False,Core T20I,Available,Normal,Curated T20I Core Pool (Verify Official ICC Squads),2026-11-20
+Jamie Overton,J Overton,England,All-Rounder,RHB,Pace,Right-arm fast,False,Core T20I,Available,Normal,Curated T20I Core Pool (Verify Official ICC Squads),2026-11-20
+Jofra Archer,JC Archer,England,Bowler,RHB,Pace,Right-arm fast,False,Core T20I,Available,Monitor Workload (Back-to-Back Games),Curated T20I Core Pool (Verify Official ICC Squads),2026-11-20
+Adil Rashid,AU Rashid,England,Bowler,RHB,Spin,Right-arm legbreak,False,Core T20I,Available,Normal,Curated T20I Core Pool (Verify Official ICC Squads),2026-11-20
+Mark Wood,MA Wood,England,Bowler,RHB,Pace,Right-arm fast,False,Core T20I,Available,Normal,Curated T20I Core Pool (Verify Official ICC Squads),2026-11-20
+Brydon Carse,BA Carse,England,All-Rounder,RHB,Pace,Right-arm fast,False,Core T20I,Available,Normal,Curated T20I Core Pool (Verify Official ICC Squads),2026-11-20
+Rehan Ahmed,Rehan Ahmed,England,All-Rounder,RHB,Spin,Right-arm legbreak,False,Core T20I,Available,Normal,Curated T20I Core Pool (Verify Official ICC Squads),2026-11-20
+Quinton de Kock,Q de Kock,South Africa,WK-Batter,LHB,None,None,False,Core T20I,Available,Normal,Curated T20I Core Pool (Verify Official ICC Squads),2026-11-20
+Ryan Rickelton,RD Rickelton,South Africa,WK-Batter,LHB,None,None,False,Core T20I,Available,Normal,Curated T20I Core Pool (Verify Official ICC Squads),2026-11-20
+Aiden Markram,AK Markram,South Africa,Batter,RHB,Spin,Right-arm offbreak,False,Core T20I,Available,Normal,Curated T20I Core Pool (Verify Official ICC Squads),2026-11-20
+Tristan Stubbs,T Stubbs,South Africa,WK-Batter,RHB,Spin,Right-arm offbreak,False,Core T20I,Available,Normal,Curated T20I Core Pool (Verify Official ICC Squads),2026-11-20
+Heinrich Klaasen,H Klaasen,South Africa,WK-Batter,RHB,None,None,False,Core T20I,Available,Normal,Curated T20I Core Pool (Verify Official ICC Squads),2026-11-20
+David Miller,DA Miller,South Africa,Batter,LHB,None,None,False,Core T20I,Available,Normal,Curated T20I Core Pool (Verify Official ICC Squads),2026-11-20
+Dewald Brevis,D Brevis,South Africa,Batter,RHB,Spin,Right-arm legbreak,False,Core T20I,Available,Normal,Curated T20I Core Pool (Verify Official ICC Squads),2026-11-20
+Marco Jansen,M Jansen,South Africa,All-Rounder,RHB,Pace,Left-arm fast,False,Core T20I,Available,Normal,Curated T20I Core Pool (Verify Official ICC Squads),2026-11-20
+Kagiso Rabada,K Rabada,South Africa,Bowler,LHB,Pace,Right-arm fast,False,Core T20I,Available,Normal,Curated T20I Core Pool (Verify Official ICC Squads),2026-11-20
+Anrich Nortje,A Nortje,South Africa,Bowler,RHB,Pace,Right-arm fast,False,Core T20I,Available,Normal,Curated T20I Core Pool (Verify Official ICC Squads),2026-11-20
+Keshav Maharaj,KA Maharaj,South Africa,Bowler,RHB,Spin,Left-arm orthodox,False,Core T20I,Available,Normal,Curated T20I Core Pool (Verify Official ICC Squads),2026-11-20
+Lungi Ngidi,L Ngidi,South Africa,Bowler,RHB,Pace,Right-arm fast,False,Core T20I,Available,Normal,Curated T20I Core Pool (Verify Official ICC Squads),2026-11-20
+Gerald Coetzee,G Coetzee,South Africa,Bowler,RHB,Pace,Right-arm fast,False,Core T20I,Available,Normal,Curated T20I Core Pool (Verify Official ICC Squads),2026-11-20
+Nandre Burger,N Burger,South Africa,Bowler,LHB,Pace,Left-arm fast,False,Core T20I,Available,Normal,Curated T20I Core Pool (Verify Official ICC Squads),2026-11-20
+Finn Allen,FH Allen,New Zealand,WK-Batter,RHB,None,None,False,Core T20I,Available,Normal,Curated T20I Core Pool (Verify Official ICC Squads),2026-11-20
+Devon Conway,DP Conway,New Zealand,WK-Batter,LHB,None,None,False,Core T20I,Available,Normal,Curated T20I Core Pool (Verify Official ICC Squads),2026-11-20
+Rachin Ravindra,R Ravindra,New Zealand,All-Rounder,LHB,Spin,Left-arm orthodox,False,Core T20I,Available,Normal,Curated T20I Core Pool (Verify Official ICC Squads),2026-11-20
+Glenn Phillips,GD Phillips,New Zealand,All-Rounder,RHB,Spin,Right-arm offbreak,False,Core T20I,Available,Normal,Curated T20I Core Pool (Verify Official ICC Squads),2026-11-20
+Daryl Mitchell,DJ Mitchell,New Zealand,All-Rounder,RHB,Pace,Right-arm medium,False,Core T20I,Available,Normal,Curated T20I Core Pool (Verify Official ICC Squads),2026-11-20
+Tim Seifert,TL Seifert,New Zealand,WK-Batter,RHB,None,None,False,Core T20I,Available,Normal,Curated T20I Core Pool (Verify Official ICC Squads),2026-11-20
+Mitchell Santner,MJ Santner,New Zealand,All-Rounder,LHB,Spin,Left-arm orthodox,False,Core T20I,Available,Normal,Curated T20I Core Pool (Verify Official ICC Squads),2026-11-20
+Trent Boult,TA Boult,New Zealand,Bowler,RHB,Pace,Left-arm fast-medium,False,Core T20I,Available,Normal,Curated T20I Core Pool (Verify Official ICC Squads),2026-11-20
+Lockie Ferguson,LH Ferguson,New Zealand,Bowler,RHB,Pace,Right-arm fast,False,Core T20I,Available,Normal,Curated T20I Core Pool (Verify Official ICC Squads),2026-11-20
+Matt Henry,MJ Henry,New Zealand,Bowler,RHB,Pace,Right-arm fast-medium,False,Core T20I,Available,Normal,Curated T20I Core Pool (Verify Official ICC Squads),2026-11-20
+Kyle Jamieson,KA Jamieson,New Zealand,Bowler,RHB,Pace,Right-arm fast-medium,False,Core T20I,Available,Normal,Curated T20I Core Pool (Verify Official ICC Squads),2026-11-20
+Jacob Duffy,JA Duffy,New Zealand,Bowler,RHB,Pace,Right-arm fast-medium,False,Core T20I,Available,Normal,Curated T20I Core Pool (Verify Official ICC Squads),2026-11-20
+Adam Milne,AF Milne,New Zealand,Bowler,RHB,Pace,Right-arm fast,False,Core T20I,Available,Normal,Curated T20I Core Pool (Verify Official ICC Squads),2026-11-20

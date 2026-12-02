@@ -1,0 +1,185 @@
+player_full,cricsheet_name,team,role,batting_hand,bowling_group,is_overseas,status,bowling_style,availability_status,source,verification_date,workload_flag
+Rohit Sharma,RG Sharma,Mumbai Indians,Batter,RHB,,False,Retained,Right-arm medium-fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Suryakumar Yadav,SA Yadav,Mumbai Indians,Batter,RHB,,False,Retained,Right-arm medium-fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Tilak Varma,Tilak Varma,Mumbai Indians,Batter,LHB,Spin,False,Retained,Right-arm spin,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Jasprit Bumrah,JJ Bumrah,Mumbai Indians,Bowler,RHB,Pace,False,Retained,Right-arm fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Monitor Workload (Back-to-Back Games)
+Arshdeep Singh,Arshdeep Singh,Mumbai Indians,Bowler,LHB,Pace,False,Trade (PBKS),Left-arm fast-medium,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Naman Dhir,Naman Dhir,Mumbai Indians,All-Rounder,RHB,Spin,False,Retained,Right-arm spin,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Shardul Thakur,SN Thakur,Mumbai Indians,All-Rounder,RHB,Pace,False,Retained,Right-arm fast-medium,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Raj Angad Bawa,RA Bawa,Mumbai Indians,All-Rounder,LHB,Pace,False,Retained,Right-arm medium-fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Ashwani Kumar,Ashwani Kumar,Mumbai Indians,Bowler,LHB,Pace,False,Retained,Left-arm medium,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Raghu Sharma,Raghu Sharma,Mumbai Indians,Bowler,RHB,Spin,False,Retained,Right-arm legbreak,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Quinton de Kock,Q de Kock,Mumbai Indians,WK-Batter,LHB,,True,Retained,Right-arm medium-fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Ryan Rickelton,RD Rickelton,Mumbai Indians,WK-Batter,LHB,,True,Retained,Right-arm medium-fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Will Jacks,WG Jacks,Mumbai Indians,All-Rounder,RHB,Spin,True,Retained,Right-arm offbreak,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Mitchell Santner,MJ Santner,Mumbai Indians,All-Rounder,LHB,Spin,True,Retained,Left-arm orthodox,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Sherfane Rutherford,SE Rutherford,Mumbai Indians,Batter,LHB,Pace,True,Retained,Right-arm medium-fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Corbin Bosch,C Bosch,Mumbai Indians,All-Rounder,RHB,Pace,True,Retained,Right-arm fast-medium,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Ruturaj Gaikwad,RD Gaikwad,Chennai Super Kings,Batter,RHB,,False,Retained,Right-arm medium-fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Sanju Samson,SV Samson,Chennai Super Kings,WK-Batter,RHB,,False,Retained,Right-arm medium-fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Shivam Dube,S Dube,Chennai Super Kings,All-Rounder,LHB,Pace,False,Retained,Right-arm medium-fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Ayush Mhatre,Ayush Mhatre,Chennai Super Kings,Batter,RHB,,False,Retained,Right-arm medium-fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Urvil Patel,Urvil Patel,Chennai Super Kings,WK-Batter,RHB,,False,Retained,Right-arm medium-fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Kartik Sharma,Kartik Sharma,Chennai Super Kings,WK-Batter,RHB,,False,Retained,Right-arm medium-fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Sarfaraz Khan,SN Khan,Chennai Super Kings,Batter,RHB,,False,Retained,Right-arm medium-fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Anshul Kamboj,A Kamboj,Chennai Super Kings,All-Rounder,RHB,Pace,False,Retained,Right-arm fast-medium,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Rahul Chahar,RD Chahar,Chennai Super Kings,Bowler,RHB,Spin,False,Retained,Right-arm legbreak,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Shreyas Gopal,S Gopal,Chennai Super Kings,Bowler,RHB,Spin,False,Retained,Right-arm legbreak,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Mukesh Choudhary,Mukesh Choudhary,Chennai Super Kings,Bowler,LHB,Pace,False,Retained,Left-arm fast-medium,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Gurjapneet Singh,Gurjapneet Singh,Chennai Super Kings,Bowler,RHB,Pace,False,Retained,Right-arm medium-fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Ramakrishna Ghosh,Ramakrishna Ghosh,Chennai Super Kings,All-Rounder,RHB,Pace,False,Retained,Right-arm medium-fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Dewald Brevis,D Brevis,Chennai Super Kings,Batter,RHB,Spin,True,Retained,Right-arm spin,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Liam Livingstone,LS Livingstone,Chennai Super Kings,All-Rounder,RHB,Spin,True,Trade (SRH),Right-arm legbreak/offbreak,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Jamie Overton,J Overton,Chennai Super Kings,All-Rounder,RHB,Pace,True,Retained,Right-arm fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Jack Edwards,J Edwards,Chennai Super Kings,All-Rounder,RHB,Pace,True,Trade (SRH),Right-arm medium-fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Noor Ahmad,Noor Ahmad,Chennai Super Kings,Bowler,RHB,Spin,True,Retained,Left-arm wrist-spin,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Akeal Hosein,AJ Hosein,Chennai Super Kings,Bowler,LHB,Spin,True,Retained,Left-arm orthodox,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Virat Kohli,V Kohli,Royal Challengers Bengaluru,Batter,RHB,,False,Retained,Right-arm medium-fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Rajat Patidar,RM Patidar,Royal Challengers Bengaluru,Batter,RHB,,False,Retained,Right-arm medium-fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Devdutt Padikkal,D Padikkal,Royal Challengers Bengaluru,Batter,LHB,,False,Retained,Right-arm medium-fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Jitesh Sharma,JM Sharma,Royal Challengers Bengaluru,WK-Batter,RHB,,False,Retained,Right-arm medium-fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Venkatesh Iyer,VR Iyer,Royal Challengers Bengaluru,All-Rounder,LHB,Pace,False,Retained,Right-arm medium-fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Krunal Pandya,KH Pandya,Royal Challengers Bengaluru,All-Rounder,LHB,Spin,False,Retained,Left-arm orthodox,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Bhuvneshwar Kumar,B Kumar,Royal Challengers Bengaluru,Bowler,RHB,Pace,False,Retained,Right-arm medium-fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Yash Dayal,Yash Dayal,Royal Challengers Bengaluru,Bowler,LHB,Pace,False,Retained,Left-arm fast-medium,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Suyash Sharma,Suyash Sharma,Royal Challengers Bengaluru,Bowler,RHB,Spin,False,Retained,Right-arm legbreak,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Rasikh Dar,Rasikh Salam,Royal Challengers Bengaluru,Bowler,RHB,Pace,False,Retained,Right-arm medium-fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Vicky Ostwal,V Ostwal,Royal Challengers Bengaluru,All-Rounder,RHB,Spin,False,Retained,Right-arm spin,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Abhinandan Singh,Abhinandan Singh,Royal Challengers Bengaluru,Bowler,RHB,Pace,False,Retained,Right-arm medium-fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Kanishk Chouhan,Kanishk Chouhan,Royal Challengers Bengaluru,All-Rounder,RHB,Spin,False,Retained,Right-arm spin,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Phil Salt,PD Salt,Royal Challengers Bengaluru,WK-Batter,RHB,,True,Retained,Right-arm medium-fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Tim David,TH David,Royal Challengers Bengaluru,All-Rounder,RHB,Spin,True,Retained,Right-arm spin,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Romario Shepherd,R Shepherd,Royal Challengers Bengaluru,All-Rounder,RHB,Pace,True,Retained,Right-arm fast-medium,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Josh Hazlewood,JR Hazlewood,Royal Challengers Bengaluru,Bowler,LHB,Pace,True,Retained,Right-arm fast-medium,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Monitor Workload (Back-to-Back Games)
+Nuwan Thushara,N Thushara,Royal Challengers Bengaluru,Bowler,RHB,Pace,True,Retained,Right-arm sling-fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Jacob Duffy,JA Duffy,Royal Challengers Bengaluru,Bowler,RHB,Pace,True,Retained,Right-arm medium-fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Jordan Cox,JM Cox,Royal Challengers Bengaluru,WK-Batter,RHB,,True,Retained,Right-arm medium-fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Rinku Singh,RK Singh,Kolkata Knight Riders,Batter,LHB,,False,Retained,Right-arm medium-fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Angkrish Raghuvanshi,A Raghuvanshi,Kolkata Knight Riders,Batter,RHB,,False,Retained,Right-arm medium-fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Manish Pandey,MK Pandey,Kolkata Knight Riders,Batter,RHB,,False,Retained,Right-arm medium-fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Ramandeep Singh,Ramandeep Singh,Kolkata Knight Riders,All-Rounder,RHB,Pace,False,Retained,Right-arm medium-fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Anukul Roy,AS Roy,Kolkata Knight Riders,All-Rounder,LHB,Spin,False,Retained,Left-arm orthodox,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Varun Chakaravarthy,CV Varun,Kolkata Knight Riders,Bowler,RHB,Spin,False,Retained,Right-arm mystery-spin,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Harshit Rana,Harshit Rana,Kolkata Knight Riders,Bowler,RHB,Pace,False,Retained,Right-arm fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Vaibhav Arora,VG Arora,Kolkata Knight Riders,Bowler,RHB,Pace,False,Retained,Right-arm fast-medium,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Kartik Tyagi,Kartik Tyagi,Kolkata Knight Riders,Bowler,RHB,Pace,False,Retained,Right-arm medium-fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Prashant Solanki,PH Solanki,Kolkata Knight Riders,Bowler,RHB,Spin,False,Retained,Right-arm spin,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Sarthak Ranjan,Sarthak Ranjan,Kolkata Knight Riders,All-Rounder,RHB,Pace,False,Retained,Right-arm medium-fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Saurabh Dubey,Saurabh Dubey,Kolkata Knight Riders,Bowler,LHB,Pace,False,Retained,Right-arm medium-fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Sunil Narine,SP Narine,Kolkata Knight Riders,All-Rounder,LHB,Spin,True,Retained,Right-arm offbreak,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Cameron Green,C Green,Kolkata Knight Riders,All-Rounder,RHB,Pace,True,Retained,Right-arm fast-medium,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Finn Allen,FH Allen,Kolkata Knight Riders,WK-Batter,RHB,,True,Retained,Right-arm medium-fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Tim Seifert,TL Seifert,Kolkata Knight Riders,WK-Batter,RHB,,True,Retained,Right-arm medium-fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Rovman Powell,R Powell,Kolkata Knight Riders,Batter,RHB,Pace,True,Retained,Right-arm medium-fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Abhishek Sharma,Abhishek Sharma,Sunrisers Hyderabad,All-Rounder,LHB,Spin,False,Retained,Left-arm orthodox,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Ishan Kishan,Ishan Kishan,Sunrisers Hyderabad,WK-Batter,LHB,,False,Retained,Right-arm medium-fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Nitish Kumar Reddy,Nithish Kumar Reddy,Sunrisers Hyderabad,All-Rounder,RHB,Pace,False,Retained,Right-arm medium-fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Aniket Verma,Aniket Verma,Sunrisers Hyderabad,Batter,RHB,,False,Retained,Right-arm medium-fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Smaran Ravichandran,Smaran Ravichandran,Sunrisers Hyderabad,Batter,LHB,,False,Retained,Right-arm medium-fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Salil Arora,Salil Arora,Sunrisers Hyderabad,WK-Batter,RHB,,False,Retained,Right-arm medium-fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Harsh Dubey,Harsh Dubey,Sunrisers Hyderabad,All-Rounder,LHB,Spin,False,Retained,Left-arm orthodox,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Khaleel Ahmed,KK Ahmed,Sunrisers Hyderabad,Bowler,RHB,Pace,False,Trade (CSK),Left-arm fast-medium,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+T. Natarajan,T Natarajan,Sunrisers Hyderabad,Bowler,LHB,Pace,False,Trade (DC),Left-arm fast-medium,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Sakib Hussain,Sakib Hussain,Sunrisers Hyderabad,Bowler,RHB,Pace,False,Retained,Right-arm medium-fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Praful Hinge,Praful Hinge,Sunrisers Hyderabad,Bowler,RHB,Pace,False,Retained,Right-arm medium-fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Shivang Kumar,Shivang Kumar,Sunrisers Hyderabad,All-Rounder,LHB,Spin,False,Retained,Right-arm spin,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Krains Fuletra,Krains Fuletra,Sunrisers Hyderabad,Bowler,LHB,Spin,False,Retained,Right-arm spin,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Heinrich Klaasen,H Klaasen,Sunrisers Hyderabad,WK-Batter,RHB,,True,Retained,Right-arm medium-fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Pat Cummins,PJ Cummins,Sunrisers Hyderabad,Bowler,RHB,Pace,True,Retained,Right-arm fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Monitor Workload (Back-to-Back Games)
+Nathan Ellis,NT Ellis,Sunrisers Hyderabad,Bowler,RHB,Pace,True,Trade (CSK),Right-arm fast-medium,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Brydon Carse,BA Carse,Sunrisers Hyderabad,All-Rounder,RHB,Pace,True,Retained,Right-arm fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Eshan Malinga,E Malinga,Sunrisers Hyderabad,Bowler,RHB,Pace,True,Retained,Right-arm fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Yashasvi Jaiswal,YBK Jaiswal,Rajasthan Royals,Batter,LHB,,False,Retained,Right-arm medium-fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Vaibhav Sooryavanshi,Vaibhav Sooryavanshi,Rajasthan Royals,Batter,LHB,,False,Retained,Right-arm medium-fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Riyan Parag,R Parag,Rajasthan Royals,All-Rounder,RHB,Spin,False,Retained,Right-arm spin,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Dhruv Jurel,DC Jurel,Rajasthan Royals,WK-Batter,RHB,,False,Retained,Right-arm medium-fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Ravindra Jadeja,RA Jadeja,Rajasthan Royals,All-Rounder,LHB,Spin,False,Retained,Left-arm orthodox,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Shubham Dubey,SB Dubey,Rajasthan Royals,Batter,LHB,,False,Retained,Right-arm medium-fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Mohammed Shami,Mohammed Shami,Rajasthan Royals,Bowler,RHB,Pace,False,Trade (LSG),Right-arm fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Monitor Workload (Back-to-Back Games)
+Ravi Bishnoi,Ravi Bishnoi,Rajasthan Royals,Bowler,RHB,Spin,False,Retained,Right-arm legbreak,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Sandeep Sharma,Sandeep Sharma,Rajasthan Royals,Bowler,RHB,Pace,False,Retained,Right-arm medium,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Manimaran Siddharth,M Siddharth,Rajasthan Royals,Bowler,RHB,Spin,False,Trade (LSG),Left-arm orthodox,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Sushant Mishra,Sushant Mishra,Rajasthan Royals,Bowler,LHB,Pace,False,Retained,Right-arm medium-fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Aman Rao Perala,Aman Rao Perala,Rajasthan Royals,Batter,RHB,,False,Retained,Right-arm medium-fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Brijesh Sharma,Brijesh Sharma,Rajasthan Royals,Bowler,RHB,Pace,False,Retained,Right-arm medium-fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Yash Raj Punja,Yash Raj Punja,Rajasthan Royals,Bowler,RHB,Spin,False,Retained,Right-arm spin,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Jofra Archer,JC Archer,Rajasthan Royals,Bowler,RHB,Pace,True,Retained,Right-arm fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Monitor Workload (Back-to-Back Games)
+Nandre Burger,N Burger,Rajasthan Royals,Bowler,LHB,Pace,True,Retained,Left-arm fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Donovan Ferreira,D Ferreira,Rajasthan Royals,WK-Batter,RHB,Spin,True,Retained,Right-arm spin,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Lhuan-dre Pretorius,L Pretorius,Rajasthan Royals,WK-Batter,LHB,,True,Retained,Right-arm medium-fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Dasun Shanaka,MD Shanaka,Rajasthan Royals,All-Rounder,RHB,Pace,True,Retained,Right-arm medium-fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+KL Rahul,KL Rahul,Delhi Capitals,WK-Batter,RHB,,False,Retained,Right-arm medium-fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Rishabh Pant,RR Pant,Delhi Capitals,WK-Batter,LHB,,False,Trade (LSG),Right-arm medium-fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Axar Patel,AR Patel,Delhi Capitals,All-Rounder,LHB,Spin,False,Retained,Left-arm orthodox,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Prithvi Shaw,PP Shaw,Delhi Capitals,Batter,RHB,,False,Retained,Right-arm medium-fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Ashutosh Sharma,Ashutosh Sharma,Delhi Capitals,All-Rounder,RHB,,False,Retained,Right-arm medium-fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Sameer Rizvi,Sameer Rizvi,Delhi Capitals,Batter,RHB,Spin,False,Retained,Right-arm spin,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Mukesh Kumar,Mukesh Kumar,Delhi Capitals,Bowler,RHB,Pace,False,Retained,Right-arm fast-medium,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Vipraj Nigam,Vipraj Nigam,Delhi Capitals,All-Rounder,RHB,Spin,False,Retained,Right-arm legbreak,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Zeeshan Ansari,Zeeshan Ansari,Delhi Capitals,Bowler,RHB,Spin,False,Trade (SRH),Right-arm legbreak,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Auqib Dar,Auqib Dar,Delhi Capitals,Bowler,RHB,Pace,False,Retained,Right-arm medium-fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Madhav Tiwari,Madhav Tiwari,Delhi Capitals,All-Rounder,RHB,Pace,False,Retained,Right-arm medium-fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Tripurana Vijay,Tripurana Vijay,Delhi Capitals,All-Rounder,RHB,Spin,False,Retained,Right-arm spin,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Tristan Stubbs,T Stubbs,Delhi Capitals,WK-Batter,RHB,Spin,True,Retained,Right-arm spin,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+David Miller,DA Miller,Delhi Capitals,Batter,LHB,,True,Retained,Right-arm medium-fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Lungi Ngidi,L Ngidi,Delhi Capitals,Bowler,RHB,Pace,True,Retained,Right-arm fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Kyle Jamieson,KA Jamieson,Delhi Capitals,Bowler,RHB,Pace,True,Retained,Right-arm fast-medium,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Shreyas Iyer,SS Iyer,Punjab Kings,Batter,RHB,,False,Retained,Right-arm medium-fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Hardik Pandya,HH Pandya,Punjab Kings,All-Rounder,RHB,Pace,False,Trade (MI),Right-arm fast-medium,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Prabhsimran Singh,P Simran Singh,Punjab Kings,WK-Batter,RHB,,False,Retained,Right-arm medium-fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Priyansh Arya,Priyansh Arya,Punjab Kings,Batter,LHB,,False,Retained,Right-arm medium-fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Shashank Singh,Shashank Singh,Punjab Kings,All-Rounder,RHB,Pace,False,Retained,Right-arm medium-fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Yuzvendra Chahal,YS Chahal,Punjab Kings,Bowler,RHB,Spin,False,Retained,Right-arm legbreak,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Harpreet Brar,Harpreet Brar,Punjab Kings,All-Rounder,LHB,Spin,False,Retained,Left-arm orthodox,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Vyshak Vijaykumar,Vijaykumar Vyshak,Punjab Kings,Bowler,RHB,Pace,False,Retained,Right-arm medium-fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Yash Thakur,Yash Thakur,Punjab Kings,Bowler,RHB,Pace,False,Retained,Right-arm medium-fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Vishnu Vinod,Vishnu Vinod,Punjab Kings,WK-Batter,RHB,,False,Retained,Right-arm medium-fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Musheer Khan,Musheer Khan,Punjab Kings,All-Rounder,RHB,Spin,False,Retained,Right-arm spin,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Suryansh Shedge,Suryansh Shedge,Punjab Kings,All-Rounder,RHB,Pace,False,Retained,Right-arm medium-fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Harnoor Pannu,Harnoor Singh,Punjab Kings,Batter,LHB,,False,Retained,Right-arm medium-fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Marcus Stoinis,MP Stoinis,Punjab Kings,All-Rounder,RHB,Pace,True,Retained,Right-arm medium,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Marco Jansen,M Jansen,Punjab Kings,All-Rounder,RHB,Pace,True,Retained,Left-arm fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Azmatullah Omarzai,Azmatullah Omarzai,Punjab Kings,All-Rounder,RHB,Pace,True,Retained,Right-arm fast-medium,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Cooper Connolly,C Connolly,Punjab Kings,All-Rounder,LHB,Spin,True,Retained,Right-arm spin,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Xavier Bartlett,XC Bartlett,Punjab Kings,Bowler,RHB,Pace,True,Retained,Right-arm fast-medium,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Ben Dwarshuis,BJ Dwarshuis,Punjab Kings,Bowler,LHB,Pace,True,Retained,Left-arm fast-medium,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Shubman Gill,Shubman Gill,Gujarat Titans,Batter,RHB,,False,Retained,Right-arm medium-fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Sai Sudharsan,B Sai Sudharsan,Gujarat Titans,Batter,LHB,,False,Retained,Right-arm medium-fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Washington Sundar,Washington Sundar,Gujarat Titans,All-Rounder,LHB,Spin,False,Retained,Right-arm offbreak,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Rahul Tewatia,R Tewatia,Gujarat Titans,All-Rounder,LHB,Spin,False,Retained,Right-arm legbreak,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Mohammed Siraj,Mohammed Siraj,Gujarat Titans,Bowler,RHB,Pace,False,Retained,Right-arm fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Prasidh Krishna,M Prasidh Krishna,Gujarat Titans,Bowler,RHB,Pace,False,Retained,Right-arm fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Harshal Patel,HV Patel,Gujarat Titans,Bowler,RHB,Pace,False,Trade (SRH),Right-arm medium-fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+R. Sai Kishore,R Sai Kishore,Gujarat Titans,Bowler,LHB,Spin,False,Retained,Left-arm orthodox,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Anuj Rawat,Anuj Rawat,Gujarat Titans,WK-Batter,LHB,,False,Retained,Right-arm medium-fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Kumar Kushagra,Kumar Kushagra,Gujarat Titans,WK-Batter,RHB,,False,Retained,Right-arm medium-fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Mohd. Arshad Khan,Arshad Khan,Gujarat Titans,All-Rounder,LHB,Pace,False,Retained,Right-arm medium-fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Nishant Sindhu,N Sindhu,Gujarat Titans,All-Rounder,LHB,Spin,False,Retained,Right-arm spin,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Manav Suthar,MJ Suthar,Gujarat Titans,Bowler,LHB,Spin,False,Retained,Right-arm spin,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Jayant Yadav,J Yadav,Gujarat Titans,All-Rounder,RHB,Spin,False,Retained,Right-arm spin,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Gurnoor Singh Brar,Gurnoor Brar,Gujarat Titans,Bowler,LHB,Pace,False,Retained,Right-arm medium-fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Ashok Sharma,Ashok Sharma,Gujarat Titans,Bowler,RHB,Pace,False,Retained,Right-arm medium-fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Jos Buttler,JC Buttler,Gujarat Titans,WK-Batter,RHB,,True,Retained,Right-arm medium-fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Rashid Khan,Rashid Khan,Gujarat Titans,Bowler,RHB,Spin,True,Retained,Right-arm legbreak,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Kagiso Rabada,K Rabada,Gujarat Titans,Bowler,LHB,Pace,True,Retained,Right-arm fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Glenn Phillips,GD Phillips,Gujarat Titans,All-Rounder,RHB,Spin,True,Retained,Right-arm spin,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Jason Holder,JO Holder,Gujarat Titans,All-Rounder,RHB,Pace,True,Retained,Right-arm fast-medium,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Tom Banton,T Banton,Gujarat Titans,WK-Batter,RHB,,True,Retained,Right-arm medium-fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Kuldeep Yadav,Kuldeep Yadav,Lucknow Super Giants,Bowler,LHB,Spin,False,Trade (DC),Left-arm wrist-spin,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Ayush Badoni,A Badoni,Lucknow Super Giants,All-Rounder,RHB,Spin,False,Retained,Right-arm spin,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Abdul Samad,Abdul Samad,Lucknow Super Giants,Batter,RHB,Spin,False,Retained,Right-arm spin,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Shahbaz Ahmed,Shahbaz Ahmed,Lucknow Super Giants,All-Rounder,LHB,Spin,False,Retained,Left-arm orthodox,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Mayank Yadav,Mayank Yadav,Lucknow Super Giants,Bowler,RHB,Pace,False,Retained,Right-arm fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Monitor Workload (Back-to-Back Games)
+Mohsin Khan,Mohsin Khan,Lucknow Super Giants,Bowler,LHB,Pace,False,Retained,Left-arm fast-medium,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Digvesh Rathi,Digvesh Singh,Lucknow Super Giants,Bowler,RHB,Spin,False,Retained,Right-arm legbreak,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Prince Yadav,Prince Yadav,Lucknow Super Giants,Bowler,RHB,Pace,False,Retained,Right-arm medium-fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Akash Singh,Akash Singh,Lucknow Super Giants,Bowler,RHB,Pace,False,Retained,Right-arm medium-fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Arjun Tendulkar,AS Tendulkar,Lucknow Super Giants,Bowler,LHB,Pace,False,Retained,Right-arm medium-fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Arshin Kulkarni,Arshin Kulkarni,Lucknow Super Giants,All-Rounder,RHB,Pace,False,Retained,Right-arm medium-fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Mukul Choudhary,Mukul Choudhary,Lucknow Super Giants,WK-Batter,RHB,,False,Retained,Right-arm medium-fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Akshat Raghuwanshi,Akshat Raghuwanshi,Lucknow Super Giants,Batter,RHB,,False,Retained,Right-arm medium-fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Nicholas Pooran,N Pooran,Lucknow Super Giants,WK-Batter,LHB,,True,Retained,Right-arm medium-fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Mitchell Marsh,MR Marsh,Lucknow Super Giants,All-Rounder,RHB,Pace,True,Retained,Right-arm fast-medium,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Aiden Markram,AK Markram,Lucknow Super Giants,Batter,RHB,Spin,True,Retained,Right-arm spin,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Josh Inglis,JP Inglis,Lucknow Super Giants,WK-Batter,RHB,,True,Retained,Right-arm medium-fast,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal
+Sam Curran,SM Curran,Lucknow Super Giants,All-Rounder,LHB,Pace,True,Trade (RR),Left-arm fast-medium,Available,Public Retention Snapshot (Verify Official Release),2026-11-18,Normal

@@ -1,0 +1,34 @@
+{
+  "app_title": "CricTactics Pro",
+  "project_name": "End-to-End T20 Cricket Decision-Support System",
+  "disclaimer": "Independent project. Not affiliated with the IPL, BCCI or any franchise. Built on open Cricsheet data.",
+  "last_updated_utc": "2026-12-02T00:00:00Z",
+  "known_limitations": [
+    "No ball-tracking, Hawk-Eye, line-and-length, seam/spin deviation, or fielding-run data in Cricsheet.",
+    "No live medical, GPS workload, or pitch-moisture/humidity sensor feeds.",
+    "2027 franchise rosters and the 62-player auction shortlist are dated snapshots; auction prices are analyst estimates."
+  ],
+  "sources": {
+    "ball_by_ball": "Cricsheet open cricket data (https://cricsheet.org/) \u2014 T20 franchise and T20I archives.",
+    "franchise_squads": {
+      "file": "data/ipl_2027_squads.csv",
+      "count": 184,
+      "verified": "2026-11-18"
+    },
+    "auction_shortlist": {
+      "file": "data/ipl_2027_auction_shortlist.csv",
+      "count": 62,
+      "verified": "2026-11-20",
+      "note": "Curated shortlist \u2014 not complete official auction pool."
+    },
+    "purses": {
+      "file": "data/ipl_2027_purses.csv",
+      "verified": "2026-11-18"
+    },
+    "t20i_squads": {
+      "file": "data/india_t20i_squads.csv",
+      "count": 73,
+      "verified": "2026-11-20"
+    }
+  }
+}
